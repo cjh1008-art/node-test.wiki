@@ -1,4 +1,4 @@
-Welcome to the node-test wiki!
+
 1.자기소개
 
 난 한세대학교 it학부 26학번 최지훈이야.너도 자기소개를 해줘
